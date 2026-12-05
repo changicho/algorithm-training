@@ -1,0 +1,15 @@
+Input: s = "abc"
+
+Output: "c"
+
+===
+
+Input: s = "adcb"
+
+Output: ""
+
+===
+
+Input: s = "zadb"
+
+Output: "db"
