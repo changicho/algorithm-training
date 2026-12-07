@@ -1,0 +1,12 @@
+Input: hamsters = "H..H"
+Output: 2
+
+===
+
+Input: hamsters = ".H.H."
+Output: 1
+
+===
+
+Input: hamsters = ".HHH."
+Output: -1
