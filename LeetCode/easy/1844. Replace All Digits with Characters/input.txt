@@ -1,0 +1,7 @@
+Input: s = "a1c1e1"
+Output: "abcdef"
+
+===
+
+Input: s = "a1b2c3d4e"
+Output: "abbdcfdhe"
