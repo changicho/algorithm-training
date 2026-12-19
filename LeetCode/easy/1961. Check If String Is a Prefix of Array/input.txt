@@ -1,0 +1,7 @@
+Input: s = "iloveleetcode", words = ["i","love","leetcode","apples"]
+Output: true
+
+===
+
+Input: s = "iloveleetcode", words = ["apples","i","love","leetcode"]
+Output: false
