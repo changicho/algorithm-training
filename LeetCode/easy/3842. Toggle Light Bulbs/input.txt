@@ -1,0 +1,9 @@
+Input: bulbs = [10,30,20,10]
+
+Output: [20,30]
+
+===
+
+Input: bulbs = [100,100]
+
+Output: []
