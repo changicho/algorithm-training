@@ -1,0 +1,9 @@
+Input: timer = 60
+
+Output: "Red"
+
+===
+
+Input: timer = 5
+
+Output: "Invalid"
