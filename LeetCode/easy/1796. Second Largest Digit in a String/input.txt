@@ -1,0 +1,7 @@
+Input: s = "dfa12321afd"
+Output: 2
+
+===
+
+Input: s = "abc1111"
+Output: -1
